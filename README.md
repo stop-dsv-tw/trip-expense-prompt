@@ -66,6 +66,35 @@ E. 待確認清單：所有不確定或需要我自己核算的地方。
 只做試算，不要代替我判斷能不能報支。
 ```
 
+## 設成固定工具（每月重複用）
+
+每個人在自己的帳號設定一次，之後每月開新對話、丟截圖就好。先把【我的資料】的辦公室地址填好，再整段貼進指示欄。
+
+**ChatGPT：用「專案」**
+
+1. 電腦版左側欄「專案」旁按「＋」，命名為「差旅費試算」。
+2. 進入專案，按右上角「⋯」→「專案設定」，把提示詞貼進「指示」欄。
+3. 每月在這個專案裡開新對話，附上截圖。
+
+**Gemini：用「Skills」**
+
+1. 電腦開 gemini.google.com，左側「Customize」→「Skills」→「Create」→「Create manually」。
+2. 名稱填 `trip-expense`，說明填「從出差清單截圖試算差旅費」，提示詞貼進指示欄，按「Create」。
+3. 每月開新對話，輸入 `/` 選這個 skill，附上截圖。
+
+**Claude：用「專案」**
+
+1. 左側「專案」→「新專案」。
+2. 進入專案，把提示詞貼進專案指示並儲存。
+3. 每月在這個專案裡開新對話，附上截圖。
+
+注意：
+
+- 傳這個 repo 的網址給同事，讓他們各自設定。不要分享自己的 ChatGPT 專案，成員會看到專案裡的對話，也就看得到你的出差紀錄。
+- ChatGPT 的自訂 GPT 與 Gemini 的 Gem 已在停用或轉換，所以這裡改用專案和 Skills。
+- 介面名稱與方案限制查於 2026-12-23，畫面不同時以官方說明為準：[ChatGPT 專案](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)、[Gemini Skills](https://support.google.com/gemini/answer/17094296)、[Claude 專案](https://support.claude.com/en/articles/9519177)。Gemini Skills 限18歲以上；免費帳號與機關帳號能不能用，請自行確認。
+- 規則修訂時，要回來複製新版提示詞，重貼一次。
+
 ## 其他檔案
 
 - [rules.md](rules.md)：計算規則與採計方式說明
